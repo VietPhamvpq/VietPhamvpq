@@ -1,6 +1,8 @@
 <div align="center">
   <h1>Hi there, I'm Viet Pham 👋</h1>
-  <p><b>Information Technology Student | Aspiring Backend Software Engineer</b></p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Information+Technology+Student+%7C+Aspiring+Backend+Software+Engineer" alt="Typing SVG" />
+  </p>
   
   <p>
     <a href="mailto:vietphamq251206@gmail.com">
