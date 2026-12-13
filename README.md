@@ -23,7 +23,7 @@
 Hi, I'm **Phạm Quốc Việt** (Viet Pham) — an Information Technology student passionate about building reliable backend systems and practical web applications.
 
 - 🔭 Currently focusing on developing backend-driven web applications with **Java (Servlet/JSP, JDBC)**, **MVC architecture**, and **MySQL**, alongside front-end practice through a **Shopee Web Clone** (**HTML, CSS, JavaScript**).
-- 🌱 Actively exploring modern **Web Development**, database query optimization, and applied cryptography (**DES**) to broaden my full-stack and security mindset.
+- 🌱 Actively exploring modern Web Development and database query optimization to broaden my full-stack engineering mindset and build more scalable applications.
 - 💻 Learning by building real-world projects from the ground up—paying close attention to clean architecture, solid exception handling for edge cases, and optimizing user experience (UX).
 
 ---
@@ -72,6 +72,6 @@ Hi, I'm **Phạm Quốc Việt** (Viet Pham) — an Information Technology stude
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=VietPhamvpq&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="VietPham GitHub Stats"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VietPhamvpq&layout=compact&langs_count=6&theme=tokyonight" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VietPhamvpq&show_icons=true&theme=tokyonight&count_private=true" alt="VietPhamvpq GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VietPhamvpq&layout=compact&langs_count=6&theme=tokyonight" alt="Top Languages" />
 </div>
