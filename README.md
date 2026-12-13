@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Viet Pham 👋</h1>
  <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=850&lines=Information+Technology+Student+%7C+Aspiring+Backend+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=850&lines=Information+Technology+Student+%7C+Aspiring+Backend+Software+Engineer." alt="Typing SVG" />
 </p>
   </p>
   
@@ -35,7 +35,6 @@ Hi, I'm **Phạm Quốc Việt** (Viet Pham) — an Information Technology stude
 
 ---
 
-### 🛠️ Tech Stack & Tools
 
 ### 🛠️ Tech Stack & Tools
 
